@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.dart_tool/
+.flutter-plugins*
+.packages
+build/
+coverage/
+android/local.properties
+android/key.properties
+android/*.jks
+android/*.keystore
+windows/flutter/ephemeral/
+config/dev.json
+config/prod.json
+*.iml
+.idea/
